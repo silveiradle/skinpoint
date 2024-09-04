@@ -1,29 +1,30 @@
 # SkinPoint
 
 ## Descrição
-O Skin Point é uma plataforma web responsiva, integrada e autenticada via OAuth com a Steam. Nela, os usuários podem fazer login com sua conta Steam, acessar seu inventário—atualmente limitado a itens do jogo Counter-Strike 2—e selecionar itens que desejam vender. A plataforma facilita as transações por meio de um BOT, oferecendo aos usuários o valor de mercado em dólares. Os fundos recebidos são creditados na carteira da plataforma, podendo ser usados para comprar outras skins diretamente na plataforma.
+O **Skin Point** é uma plataforma web responsiva, projetada para permitir que os usuários negociem skins de jogos de forma segura e eficiente. Integrada com o sistema de autenticação OAuth da Steam, a plataforma permite que os usuários façam login utilizando suas contas Steam, acessem seus inventários—atualmente focados em itens do jogo Counter-Strike 2—e selecionem os itens que desejam vender. As transações são realizadas por meio de um BOT automatizado, garantindo que os usuários recebam o valor de mercado atual em dólares. Os fundos são creditados na carteira do usuário dentro da plataforma, podendo ser usados para adquirir outras skins diretamente no Skin Point.
 
-## Tecnologia (TechStack)
+## Tecnologia (Tech Stack)
+### Frontend:
+- **JavaScript**: Linguagem de programação principal para a construção da interface.
+- **React.js**: Utilizado para criar uma interface de usuário dinâmica e responsiva.
+- **TailwindCSS**: Framework CSS para estilização, escolhida pela sua flexibilidade e facilidade de uso com React.
+- **PostCSS**: Ferramenta de transformação de CSS que facilita o uso de TailwindCSS.
+
+### Backend:
+- **JavaScript**: Linguagem utilizada para o desenvolvimento do lado do servidor.
+- **Node.js**: Ambiente de execução JavaScript server-side, escolhido pela sua performance e escalabilidade.
+- **Express.js**: Framework minimalista para Node.js, utilizado para criar a API RESTful.
+- **Pacotes Steam**: Ferramentas integradas para interagir com a Steam API, essencial para a autenticação e operações com inventário.
+- **OAuth**: Protocolo utilizado para a autenticação segura dos usuários via Steam.
+- **Cors**: Middleware para permitir o acesso a recursos entre diferentes domínios, garantindo a segurança das requisições.
+
+## Instruções do Projeto
+### Estrutura do Projeto
+Abaixo está uma visão geral da estrutura de diretórios do projeto:
 
 
-## Intruções do projeto (Estrutura de pastas e como rodar a aplicação)
-Frontend:
-- JavaScript
--  React.JS
--  TailwindCSS
--  PostCSS
+### Como Rodar a Aplicação
 
-Backend:
-- JavaScript
-- Node.JS
-- Express
-- Steam packages
-- OAuth
-- Cors
-
-### Estrutura do projeto
-
-### How-to-run
-
-## Desenvolvedores
-- Leandro Silveira
+#### Pré-requisitos:
+- **Node.js** instalado (versão 14.x ou superior).
+- **npm** ou **yarn** instalado.
