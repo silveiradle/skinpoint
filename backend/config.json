@@ -1,0 +1,7 @@
+{
+    "username": "skinpointbot1",
+    "password": "tradeBOT@24",
+    "sharedSecret": "your_shared_secret",
+    "identitySecret": "your_identity_secret",
+    "apiKey": "your_steam_api_key"
+  }
