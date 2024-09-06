@@ -19,6 +19,7 @@ O **Skin Point** é uma plataforma web responsiva, projetada para permitir que o
 - **Cors**: Middleware para permitir o acesso a recursos entre diferentes domínios, garantindo a segurança das requisições.
 
 ## Instruções do Projeto
+
 ### Estrutura do Projeto
 Abaixo está uma visão geral da estrutura de diretórios do projeto:
 
@@ -28,3 +29,24 @@ Abaixo está uma visão geral da estrutura de diretórios do projeto:
 #### Pré-requisitos:
 - **Node.js** instalado (versão 14.x ou superior).
 - **npm** ou **yarn** instalado.
+
+
+### Páginas
+
+## Início (home)
+Landing page inicial onde os usuários não autenticados caem, mostrando algumas informações, quantas skins cadastradas, quantos usuários e etc.
+
+## Trocar
+Página para trocar itens, o usuário seleciona quais itens ele vai querer colocar a venda e quanto isso vai gerar de dinheiro pra ele. No canto direito terá os itens já ofertados para que ele possa escolher
+
+## Mercado
+Página para selecionar os itens e coloca-los a venda.
+
+## FAQ
+Dúvidas frequentes e como solucionar
+
+## Perfil
+Dados do usuário
+
+
+### 
