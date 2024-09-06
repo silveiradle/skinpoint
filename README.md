@@ -31,22 +31,19 @@ Abaixo está uma visão geral da estrutura de diretórios do projeto:
 - **npm** ou **yarn** instalado.
 
 
-### Páginas
+## Páginas
 
-## Início (home)
+### Início (home)
 Landing page inicial onde os usuários não autenticados caem, mostrando algumas informações, quantas skins cadastradas, quantos usuários e etc.
 
-## Trocar
+### Trocar
 Página para trocar itens, o usuário seleciona quais itens ele vai querer colocar a venda e quanto isso vai gerar de dinheiro pra ele. No canto direito terá os itens já ofertados para que ele possa escolher
 
-## Mercado
+### Mercado
 Página para selecionar os itens e coloca-los a venda.
 
-## FAQ
+### FAQ
 Dúvidas frequentes e como solucionar
 
-## Perfil
+### Perfil
 Dados do usuário
-
-
-### 
